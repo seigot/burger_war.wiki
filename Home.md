@@ -1,4 +1,4 @@
-Welcome to the burger_war_ohirugohan wiki!
+Welcome to the burger_war @ team ohirugohan wiki!
 
 ## サンプルコード
   ランダム走行するサンプルコード
