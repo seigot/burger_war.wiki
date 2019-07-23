@@ -24,3 +24,8 @@ emacs launch/your_burger.launch
 　→node type=MyRun.py に変更する
 ```
 
+３．launchする
+
+```
+bash scripts/start.sh
+```
