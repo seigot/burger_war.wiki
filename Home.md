@@ -1,1 +1,1 @@
-Welcome to the burger_war ohirugohan wiki!
+Welcome to the burger_war_ohirugohan wiki!
