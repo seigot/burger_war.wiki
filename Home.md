@@ -11,17 +11,16 @@ cat scripts/randomRun.py
 ## 自作コードを起動したい場合（python編）
 １．自作コードMyRun.pyを作成
 
-`
+```
 cd ~/catkin_ws/src/burger_war/burger_war
 emacs scripts/MyRun.py
-`
+```
 
 ２．launchファイル名を変更
 
-`
+```
 cd ~/catkin_ws/src/burger_war/burger_war/
 emacs launch/your_burger.launch
-　
-`
-→node type=MyRun.py に変更する
+　→node type=MyRun.py に変更する
+```
 
