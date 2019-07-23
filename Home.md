@@ -29,3 +29,8 @@ emacs launch/your_burger.launch
 ```
 bash scripts/start.sh
 ```
+
+## 利用可能なライブラリ
+openCV
+※逐一追加予定
+※その他一般的なライブラリもインストール手順が明確であれば利用可能と思います。
