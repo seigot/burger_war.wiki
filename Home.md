@@ -1,7 +1,7 @@
 Welcome to the burger_war @ team ohirugohan wiki!
 
 ## サンプルコード
-  ランダム走行するサンプルコード
+  ランダム走行するサンプルコード([randomRun.py](https://github.com/seigot/burger_war/blob/master/burger_war/scripts/randomRun.py))
 
 ```
 cd ~/catkin_ws/src/burger_war/burger_war
