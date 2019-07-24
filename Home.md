@@ -41,8 +41,8 @@ openCV <br>
 ## burger_warルール
 Burger War ルール：[burgerwar ルール](https://github.com/seigot/burger_war/blob/master/rulebook.md) <br>
 Burger War フィールド図：[doc/burger_war_field.pdf](https://github.com/seigot/burger_war/blob/master/doc/burger_war_field.pdf) <br>
-Burger War スペック：[doc/burger_spec.pdf](https://github.com/seigot/burger_war/blob/master/doc/burger_spec.pdf)
-[運営側へのFAQ](https://github.com/OneNightROBOCON/burger_war/blob/master/QA.md)
+Burger War スペック：[doc/burger_spec.pdf](https://github.com/seigot/burger_war/blob/master/doc/burger_spec.pdf) <br>
+運営側のFAQ：[運営側のFAQ](https://github.com/OneNightROBOCON/burger_war/blob/master/QA.md)
 
 ## トラブルシューティング
 ### ROS環境設定
