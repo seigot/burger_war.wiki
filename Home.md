@@ -42,3 +42,7 @@ Burger War ルール：[burgerwar ルール](https://github.com/seigot/burger_wa
 Burger War フィールド図：[doc/burger_war_field.pdf](https://github.com/seigot/burger_war/blob/master/doc/burger_war_field.pdf) <br>
 Burger War スペック：[doc/burger_spec.pdf](https://github.com/seigot/burger_war/blob/master/doc/burger_spec.pdf)
 
+## トラブルシューティング
+### 環境構築
+sudo resdep init を実行時に "ImportError: No module named 'rosdep2'"が出る場合は
+sudo pip install -U resdep を実行することで解消する
