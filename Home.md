@@ -43,6 +43,19 @@ Burger War フィールド図：[doc/burger_war_field.pdf](https://github.com/se
 Burger War スペック：[doc/burger_spec.pdf](https://github.com/seigot/burger_war/blob/master/doc/burger_spec.pdf)
 
 ## トラブルシューティング
-### 環境構築
+### ROS環境設定
 sudo resdep init を実行時に "ImportError: No module named 'rosdep2'"が出る場合は
-sudo pip install -U resdep を実行することで解消する
+rosdep のインストールで解決
+ sudo pip install -U rosdep
+
+### シミュレータ起動
+bash scripts/sim_with_judge.sh を実行時に、"ImportError: No module named 'defusedxml'" が出る場合は、
+defusedxmlのインストールで解決
+  sudo pip install defusedxml
+
+bash scripts/sim_with_judge.sh を実行時に、下記エラーが出る場合は・・・・現在対応中
+---------------------------------------------------------------------------------------------------
++ bash judge/test_scripts/init_single_play.sh judge/marker_set/sim.csv localhost:5000 you enemy
+=================RESET======================
+curl: (7) Failed to connect to localhost port 5000: 接続を拒否されました
+---------------------------------------------------------------------------------------------------
