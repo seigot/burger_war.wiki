@@ -8,6 +8,8 @@ cd ~/catkin_ws/src/burger_war/burger_war
 cat scripts/randomRun.py
 ```
 
+1ms周期でランダムにcmd_velをpublishしているようです。
+
 ## 自作コードを起動したい場合（python編）
 １．自作コードMyRun.pyを作成
 
