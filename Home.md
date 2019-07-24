@@ -36,7 +36,7 @@ openCV <br>
 ※その他一般的なライブラリもインストール手順が明確であれば利用可能と思います。
 
 ## burger_warルール
-Burger war ルール：[burgerwar ルール](https://github.com/seigot/burger_war/blob/master/rulebook.md)
+Burger war ルール：[burgerwar ルール](https://github.com/seigot/burger_war/blob/master/rulebook.md) <br>
 Burger War フィールド図：[doc/burger_war_field.pdf](https://github.com/seigot/burger_war/blob/master/doc/burger_war_field.pdf) <br>
 Burger War スペック：[doc/burger_spec.pdf](https://github.com/seigot/burger_war/blob/master/doc/burger_spec.pdf)
 
