@@ -29,6 +29,7 @@ emacs launch/your_burger.launch
 ３．launchする
 
 ```
+cd ~/catkin_ws/src/burger_war
 bash scripts/start.sh
 ```
 
