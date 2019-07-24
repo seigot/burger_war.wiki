@@ -49,13 +49,13 @@ rosdep のインストールで解決
  sudo pip install -U rosdep
 
 ### シミュレータ起動
-bash scripts/sim_with_judge.sh を実行時に、"ImportError: No module named 'defusedxml'" が出る場合は、
-defusedxmlのインストールで解決
-  sudo pip install defusedxml
+1. bash scripts/sim_with_judge.sh を実行時に、"ImportError: No module named 'defusedxml'" が出る場合は、<br>
+defusedxmlのインストールで解決 <br>
+  sudo pip install defusedxml <br>
 
-bash scripts/sim_with_judge.sh を実行時に、下記エラーが出る場合は・・・・現在対応中
+2. bash scripts/sim_with_judge.sh を実行時に、下記エラーが出る場合は・・・・現在対応中
 ---------------------------------------------------------------------------------------------------
-+ bash judge/test_scripts/init_single_play.sh judge/marker_set/sim.csv localhost:5000 you enemy
-=================RESET======================
-curl: (7) Failed to connect to localhost port 5000: 接続を拒否されました
++ bash judge/test_scripts/init_single_play.sh judge/marker_set/sim.csv localhost:5000 you enemy <br>
+=================RESET====================== <br>
+curl: (7) Failed to connect to localhost port 5000: 接続を拒否されました <br>
 ---------------------------------------------------------------------------------------------------
