@@ -61,6 +61,13 @@ $ catkin_make
 $ roslaunch burger_joy burger_joy.launch
 ```
 
+red_bot/blue_botのビュー表示も可能
+
+```
+$ ls ~/catkin_ws/src/burger_war/burger_war/scripts/.
+seigoRun_red.py seigoRun_blue.py
+```
+
 ## 利用可能なライブラリ
 openCV <br>
 ※逐一追加予定 <br>
