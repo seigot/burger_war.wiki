@@ -52,10 +52,12 @@ bash scripts/start.sh
 > [GitHub teleop_twist_keyboard ](https://github.com/ros-teleop/teleop_twist_keyboard)
 
 キーボード VS JOYコントローラ(/dev/input/js0) ができるようburger_joyノードを自作
+```
 $ ls ~/catkin_ws/src/burger_war/other/burger_joy/.
 $ cd ~/catkin_ws 
 $ catkin_make 
 $ roslaunch burger_joy burger_joy.launch
+```
 
 ## 利用可能なライブラリ
 openCV <br>
