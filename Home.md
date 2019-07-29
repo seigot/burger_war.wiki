@@ -39,17 +39,23 @@ bash scripts/start.sh
 
 ## キーボードからGAZEBO上のTurtlebot3を操作
 
-teleop-twist-keyboardパッケージを使えばよい
+> teleop-twist-keyboardパッケージを使えばよい
+> 
+> ```
+> インストール
+> $ sudo apt-get install ros-kinetic-teleop-twist-keyboard
+> 起動
+> $ rosrun teleop_twist_keyboard teleop_twist_keyboard.py cmd_vel:=red_bot/cmd_vel
+> ```
+> （参考）
+> [キーボードでロボット操作 - teleop_twist_keyboard ](https://kuwamai.hatenablog.com/entry/2019/05/09/200000)
+> [GitHub teleop_twist_keyboard ](https://github.com/ros-teleop/teleop_twist_keyboard)
 
-```
-インストール
-$ sudo apt-get install ros-kinetic-teleop-twist-keyboard
-起動
-$ rosrun teleop_twist_keyboard teleop_twist_keyboard.py cmd_vel:=red_bot/cmd_vel
-```
-（参考）
-[キーボードでロボット操作 - teleop_twist_keyboard ](https://kuwamai.hatenablog.com/entry/2019/05/09/200000)
-[GitHub teleop_twist_keyboard ](https://github.com/ros-teleop/teleop_twist_keyboard)
+キーボード VS JOYコントローラ(/dev/input/js0) ができるようburger_joyノードを自作
+$ ls ~/catkin_ws/src/burger_war/other/burger_joy/.
+$ cd ~/catkin_ws 
+$ catkin_make 
+$ roslaunch burger_joy burger_joy.launch
 
 ## 利用可能なライブラリ
 openCV <br>
