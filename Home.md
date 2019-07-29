@@ -53,7 +53,7 @@ bash scripts/start.sh
 
 キーボード VS JOYコントローラ(/dev/input/js0) ができるようburger_joyノードを自作
 ```
-$ ls ~/catkin_ws/src/burger_war
+$ cd ~/catkin_ws/src/burger_war
 $ git pull
 $ ls ~/catkin_ws/src/burger_war/other/burger_joy/.
 $ cd ~/catkin_ws 
