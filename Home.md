@@ -65,7 +65,7 @@ red_bot/blue_botのビュー表示も可能
 
 ```
 $ ls ~/catkin_ws/src/burger_war/burger_war/scripts/.
-seigoRun_red.py seigoRun_blue.py
+seigoRun_red.py seigoRun_blue.py のスクリプトをlaunchする
 ```
 
 ## 利用可能なライブラリ
