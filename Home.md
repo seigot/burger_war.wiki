@@ -98,3 +98,13 @@ defusedxmlのインストールで解決 <br>
 =================RESET====================== <br>
 curl: (7) Failed to connect to localhost port 5000: 接続を拒否されました <br>
 ---------------------------------------------------------------------------------------------------
+
+
+### ナビゲーションノード起動
+
+```
+export TURTLEBOT3_MODEL=burger
+
+burger_navigation起動
+$ roslaunch burger_navigation multi_robot_navigation_run.launch
+```
